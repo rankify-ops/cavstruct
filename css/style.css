@@ -305,3 +305,12 @@ h2 { font-size: clamp(32px, 4vw, 50px); font-weight: 600; line-height: 1.25; }
   .coverage-area { font-size: 24px; }
   .faq-row { margin-top: 50px; }
 }
+
+/* ---------- Form submitted page ---------- */
+.thanks-page { display: flex; flex-direction: column; min-height: 100vh; }
+.thanks-header { background: var(--blue); display: flex; justify-content: center; padding: 28px 20px; }
+.thanks-main { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px; padding: 60px 20px; text-align: center; }
+.thanks-main h1 { font-size: clamp(28px, 4vw, 44px); line-height: 1.25; }
+.thanks-main p { font-size: 18px; color: var(--text); }
+.thanks-main p a { color: var(--blue); font-weight: 600; white-space: nowrap; }
+@media (max-width: 600px) { .thanks-main .btn-blue { width: 100%; } }

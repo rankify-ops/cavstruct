@@ -62,9 +62,8 @@ document.querySelectorAll('[data-form]').forEach((form) => {
         body: JSON.stringify({ access_key: WEB3FORMS_KEY, subject: 'New quote request — cavstructprojects.com.au', ...data }),
       });
       if (!res.ok) throw new Error('bad response');
-      msg.className = 'form-msg ok';
-      msg.textContent = 'Thanks, We will contact you soon';
       form.reset();
+      window.location.assign('/form-submitted/');
     } catch (err) {
       msg.className = 'form-msg err';
       msg.textContent = 'Something went wrong';
